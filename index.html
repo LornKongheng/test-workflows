@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voltly – Electronics with the specs up front</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="wrap bar">
+      <a href="#/" class="logo" aria-label="Voltly home">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="#ff6a1a"/></svg>
+        Voltly
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/shop">All products</a>
+        <a href="#/shop?category=phones">Phones</a>
+        <a href="#/shop?category=laptops">Laptops</a>
+        <a href="#/shop?category=audio">Audio</a>
+        <a href="#/shop?category=power">Power</a>
+      </nav>
+      <form class="search" id="search-form" role="search">
+        <input id="search-input" type="search" placeholder="Search products" aria-label="Search products" />
+      </form>
+      <a href="#/cart" class="cart" aria-label="Cart">Cart <span class="badge" id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main id="main"></main>
+
+  <footer class="footer">
+    <div class="wrap fgrid">
+      <div>
+        <p class="fbrand">Voltly</p>
+        <p class="fmuted">Electronics with the specs up front. No filler, no hidden numbers.</p>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <a href="#/shop?category=phones">Phones</a>
+        <a href="#/shop?category=laptops">Laptops</a>
+        <a href="#/shop?category=audio">Audio</a>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <span>Shipping and delivery</span>
+        <span>Returns within 30 days</span>
+        <span>2-year warranty</span>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <span>support@voltly.example</span>
+        <span>Mon–Fri, 9:00–18:00</span>
+      </div>
+    </div>
+    <div class="wrap fcopy fmuted">© <span id="year"></span> Voltly. Demo store.</div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
